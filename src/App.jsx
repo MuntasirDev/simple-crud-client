@@ -3,6 +3,10 @@ import Users from './Components/Users'
 
 function App() {
 
+  const usersPromise = fetch('http://localhost:1000/users').then(res=> res.json
+    ());
+    
+
 
   return (
     <>
